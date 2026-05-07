@@ -86,3 +86,7 @@ curl "http://127.0.0.1:8787/v1/sessions/7d61b0ff-9f6f-4a0f-aee8-33bcd70045a4/ass
 ```
 
 完整接口说明在 [docs/openapi.yaml](docs/openapi.yaml)。
+
+## 许可
+
+MIT License
