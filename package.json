@@ -1,0 +1,21 @@
+{
+  "name": "chaoxing-assignment-api",
+  "version": "0.1.0",
+  "description": "Backend-agnostic REST API for Chaoxing assignment lists.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "chaoxing",
+    "assignments",
+    "homework",
+    "api"
+  ],
+  "license": "MIT"
+}
