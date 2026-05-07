@@ -1,6 +1,8 @@
-# Chaoxing Assignment API
+# 学习通作业列表 API
 
-这是一个从原 App 中提取出来的学习通作业列表服务。它不是绑定某个 App 或某种后端语言的 SDK，而是一个独立 REST API：Java、Python、Go、Node、Swift、PHP 后端都可以通过 HTTP 调用。
+备注：学习通作业列表相关逻辑是 Claude 写的。
+
+这是一个学习通作业列表服务。它不是绑定某个 App 或某种后端语言的 SDK，而是一个独立 REST API：Java、Python、Go、Node、Swift、PHP 后端都可以通过 HTTP 调用。
 
 ## 核心流程
 
@@ -84,12 +86,3 @@ curl "http://127.0.0.1:8787/v1/sessions/7d61b0ff-9f6f-4a0f-aee8-33bcd70045a4/ass
 ```
 
 完整接口说明在 [docs/openapi.yaml](docs/openapi.yaml)。
-
-## 从原项目提取出来的逻辑
-
-- 课程接口：`mooc1-api.chaoxing.com/mycourse/backclazzdata`
-- 作业接口：`mooc1-api.chaoxing.com/work/task-list`
-- 作业接口必须使用移动端 User-Agent 和 `X-Requested-With: com.chaoxing.mobile`
-- `task-list` 返回 HTML，需要解析 `<li onclick="goTask(this);"...>` 中的作业 ID、标题、状态和剩余时间
-- “剩余 X 天 X 小时 X 分钟”会转换成近似绝对截止时间
-- 默认作业列表只返回未完成、未过期且能解析出截止时间的作业
